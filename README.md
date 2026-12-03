@@ -1,0 +1,2 @@
+# tiro
+análisis del tiro
